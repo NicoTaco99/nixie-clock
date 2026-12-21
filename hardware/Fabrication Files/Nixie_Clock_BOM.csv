@@ -1,0 +1,34 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet
+BT1,1,Battery Cell Holder,,,,Battery:BatteryHolder_Keystone_3000_1x12mm,
+C1,1,100uF,,,,Capacitor_SMD:CP_Elec_6.3x5.8,
+"C2,C3,C4,C5,C6,C23,C24",7,100nF,,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+"C9,C11",2,22uF,,,,Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B_HandSolder,
+"C10,C12,C19,C20,C21",5,0.1uF,,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+C13,1,1uF,,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+C22,1,100uF 20V,,,,Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D_HandSolder,
+C25,1,10uF 250V,,,,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,
+C26,1,100nF 250V,,,,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+D2,1,ES3F,,,,Diode_SMD:D_SMC_Handsoldering,
+J1,1,USB_C_Receptacle_USB2.0_16P,,,,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,https://www.usb.org/sites/default/files/documents/usb_type-c.zip
+L2,1,33uH,,,,SamacSys_Parts:INDPM120120X805N,
+Q1,1,MPSA92,,,,Package_TO_SOT_SMD:SOT-23,http://www.onsemi.com/pub_link/Collateral/MPSA92-D.PDF
+Q2,1,MPSA42,,,,Package_TO_SOT_SMD:SOT-23,http://www.onsemi.com/pub_link/Collateral/MPSA42-D.PDF
+Q3,1,IRL640PBF,,,,Package_TO_SOT_SMD:TO-263-2,
+"R1,R2",2,5.1k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+"R3,R7,R13,R14,R17,R18,R22,R23,R24,R28",10,10k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R4,1,470k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+"R5,R8",2,100k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R6,1,150k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+"R9,R10,R11,R12",4,10k 0.5W,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+"R15,R16",2,22,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+R25,1,0.05,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+"R26,R27",2,562k,,,,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+SW1,1,SW_Push_Reset,,,,Button_Switch_THT:SW_PUSH_6mm,
+SW2,1,SW_Push_Boot,,,,Button_Switch_THT:SW_PUSH_6mm,
+SW3,1,RotaryEncoder_Switch,,,,Rotary_Encoder:RotaryEncoder_Bourns_Horizontal_PEC09-2xxxF-Sxxxx,
+"TBE1,TBE2,TBE3,TBE4",4,IN14,,,,tlnixie:IN-14-mod,
+"U2,U3,U4,U5",4,K155ID1,,,,Package_DIP:DIP-16_W7.62mm_Socket,
+U6,1,DS3231M,,,,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,http://datasheets.maximintegrated.com/en/ds/DS3231.pdf
+U7,1,ESP32-S3-WROOM-1,,,,RF_Module:ESP32-S3-WROOM-1,https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
+U8,1,AMS1117-3.3,,,,Package_TO_SOT_SMD:SOT-223-3_TabPin2,http://www.advanced-monolithic.com/pdf/ds1117.pdf
+U9,1,MAX1771CSA+,,,,Package_SO:SO-8_3.9x4.9mm_P1.27mm,https://www.analog.com/media/en/technical-documentation/data-sheets/MAX1771.pdf
